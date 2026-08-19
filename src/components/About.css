@@ -1,0 +1,161 @@
+.about__header {
+  max-width: 640px;
+  margin-bottom: var(--sp-16);
+}
+
+.about__desc {
+  color: var(--white-70);
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  margin-top: var(--sp-4);
+}
+
+/* Pillars */
+.about__pillars {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-16);
+}
+
+.about__pillar {
+  background: var(--navy-card);
+  border: 1px solid var(--navy-border);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  cursor: default;
+  transition: all var(--duration-base) var(--ease-out);
+}
+
+.about__pillar--gold:hover {
+  border-color: rgba(184, 150, 90, 0.4);
+  box-shadow: 0 8px 40px rgba(184, 150, 90, 0.12);
+}
+
+.about__pillar--blue:hover {
+  border-color: rgba(42, 92, 170, 0.4);
+  box-shadow: 0 8px 40px rgba(42, 92, 170, 0.12);
+}
+
+.about__pillar-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about__pillar--gold .about__pillar-icon {
+  background: var(--gold-dim);
+  color: var(--gold);
+}
+
+.about__pillar--blue .about__pillar-icon {
+  background: var(--blue-dim);
+  color: var(--blue-light);
+}
+
+.about__pillar-label {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--white);
+}
+
+.about__pillar-desc {
+  font-size: var(--text-sm);
+  color: var(--white-40);
+  line-height: 1.6;
+}
+
+/* Venn diagram */
+.about__venn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--sp-8) 0;
+}
+
+.about__venn-inner {
+  position: relative;
+  width: 320px;
+  height: 240px;
+}
+
+.about__venn-circle {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.about__venn-circle--1 {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(184, 150, 90, 0.08);
+  border: 1px solid rgba(184, 150, 90, 0.3);
+  color: var(--gold-light);
+}
+
+.about__venn-circle--2 {
+  bottom: 0;
+  left: 10%;
+  background: rgba(42, 92, 170, 0.08);
+  border: 1px solid rgba(42, 92, 170, 0.3);
+  color: var(--blue-light);
+}
+
+.about__venn-circle--3 {
+  bottom: 0;
+  right: 10%;
+  background: rgba(245, 242, 238, 0.04);
+  border: 1px solid rgba(245, 242, 238, 0.15);
+  color: var(--white-70);
+}
+
+.about__venn-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--navy-mid);
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--gold);
+  box-shadow: var(--shadow-gold);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about__pillars {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .about__pillars {
+    grid-template-columns: 1fr;
+  }
+  .about__venn {
+    display: none;
+  }
+}

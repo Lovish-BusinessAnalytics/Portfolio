@@ -1,0 +1,132 @@
+.contact {
+  background: var(--navy-mid);
+  border-top: 1px solid var(--navy-border);
+}
+
+.contact__wrapper {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+}
+
+.contact__top-line {
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 0 auto var(--sp-10);
+  border-radius: var(--radius-full);
+}
+
+.contact__headline {
+  margin-bottom: var(--sp-12);
+}
+
+.contact__title {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.1;
+  margin: var(--sp-4) 0;
+}
+
+.contact__title-gold {
+  color: var(--gold);
+}
+
+.contact__subtitle {
+  font-size: var(--text-lg);
+  color: var(--white-40);
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Contact details */
+.contact__details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-10);
+  text-align: left;
+}
+
+.contact__detail {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  padding: var(--sp-5) var(--sp-6);
+  background: var(--navy-card);
+  border: 1px solid var(--navy-border);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  transition: all var(--duration-base) var(--ease-out);
+}
+
+.contact__detail:hover {
+  border-color: rgba(184, 150, 90, 0.35);
+  transform: translateX(4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.contact__detail-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: var(--gold-dim);
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact__detail-icon--blue {
+  background: var(--blue-dim);
+  color: var(--blue-light);
+}
+
+.contact__detail-label {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--white-40);
+  margin-bottom: 2px;
+}
+
+.contact__detail-value {
+  font-size: var(--text-base);
+  font-weight: 500;
+  color: var(--white);
+}
+
+.contact__detail-arrow {
+  margin-left: auto;
+  color: var(--white-40);
+  flex-shrink: 0;
+  transition: transform var(--duration-fast), color var(--duration-fast);
+}
+
+.contact__detail:hover .contact__detail-arrow {
+  transform: translateX(4px);
+  color: var(--gold);
+}
+
+/* CTAs */
+.contact__ctas {
+  display: flex;
+  gap: var(--sp-3);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 480px) {
+  .contact__ctas {
+    flex-direction: column;
+  }
+
+  .contact__ctas .btn {
+    justify-content: center;
+  }
+}

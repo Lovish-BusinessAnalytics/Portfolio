@@ -1,0 +1,112 @@
+.certs__header {
+  max-width: 600px;
+  margin-bottom: var(--sp-12);
+}
+
+.certs__grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.cert-card {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-5);
+  background: var(--navy-card);
+  border: 1px solid var(--navy-border);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-5) var(--sp-6);
+  transition: all var(--duration-base) var(--ease-out);
+  cursor: default;
+}
+
+.cert-card--gold:hover {
+  border-color: rgba(184, 150, 90, 0.35);
+  box-shadow: 0 6px 30px rgba(184, 150, 90, 0.08);
+}
+
+.cert-card--blue:hover {
+  border-color: rgba(42, 92, 170, 0.35);
+  box-shadow: 0 6px 30px rgba(42, 92, 170, 0.08);
+}
+
+.cert-card--white:hover {
+  border-color: var(--white-20);
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.2);
+}
+
+.cert-card__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cert-card--gold .cert-card__icon {
+  background: var(--gold-dim);
+  color: var(--gold);
+}
+
+.cert-card--blue .cert-card__icon {
+  background: var(--blue-dim);
+  color: var(--blue-light);
+}
+
+.cert-card--white .cert-card__icon {
+  background: var(--white-10);
+  color: var(--white-70);
+}
+
+.cert-card__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+}
+
+.cert-card__title {
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--white);
+  line-height: 1.4;
+}
+
+.cert-card__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.cert-card__org {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cert-card--gold .cert-card__org { color: var(--gold); }
+.cert-card--blue .cert-card__org { color: var(--blue-light); }
+.cert-card--white .cert-card__org { color: var(--white-40); }
+
+.cert-card__date {
+  font-size: var(--text-xs);
+  color: var(--white-40);
+}
+
+.cert-card__check {
+  flex-shrink: 0;
+  color: var(--success);
+  opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+  .cert-card {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+}
